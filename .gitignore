@@ -1,0 +1,33 @@
+# Node & Playwright dependencies / browser binaries
+node_modules/
+ms-playwright/
+.playwright/
+npm-debug.log*
+
+# Scan reports, logs & media artifacts
+*.json
+!package.json
+!package-lock.json
+*.sarif
+*.html
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.webm
+*.mp4
+*.har
+*.zip
+*.tar
+*.tar.gz
+
+# Auth & environment secrets
+storage-state*.json
+auth*.json
+.env
+.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
